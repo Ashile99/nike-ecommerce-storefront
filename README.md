@@ -1,33 +1,35 @@
-# Shoe E-Commerce Website
+# Nike E-Commerce Storefront
 
-A modern, responsive shoe e-commerce website with product catalog and detail pages.
+A responsive full-stack footwear e-commerce application with product filtering, category browsing, detail pages, and a PostgreSQL-backed API.
 
 ## Features
-
-- Modern UI with responsive design
-- Product catalog with filters
-- Product detail pages
-- Category browsing
-- Featured products section
-- Newsletter subscription
+- Interactive product catalog with category and attribute filters
+- Dedicated product detail views and featured drops
+- Newsletter signup and persistent backend data layer
+- Accessible component architecture built with ShadCN UI
 
 ## Tech Stack
-
-- React with TypeScript
-- TailwindCSS with ShadCN UI components
-- Express.js backend
-- PostgreSQL database with Drizzle ORM
-- Vite for building and development
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS, ShadCN UI
+- **Backend:** Node.js, Express.js
+- **Database:** PostgreSQL, Drizzle ORM
 
 ## Getting Started
 
-1. Clone this repository
-2. Install dependencies: `npm install`
-3. Set up your PostgreSQL database and update the DATABASE_URL in .env
-4. Run database migrations: `npm run db:push`
-5. Seed the database: `npm run db:seed`
-6. Start the development server: `npm run dev`
+```bash
+git clone https://github.com/Ashile99/nike-ecommerce-storefront.git
+cd nike-ecommerce-storefront
+npm install
+cp .env.example .env
+npm run dev
+```
+
+## Roadmap
+- [ ] Add shopping cart persistence and checkout flow
+- [ ] Add seed script with sample catalog data
+- [ ] Deploy live frontend and API demo
 
 ## License
+Distributed under the MIT License. See `LICENSE` for details.
 
-MIT
+## Contact
+Ashil Edakkodan — [Behance](https://www.behance.net/aslashil) · [GitHub](https://github.com/Ashile99)
